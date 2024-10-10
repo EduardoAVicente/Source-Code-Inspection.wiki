@@ -1,3 +1,4 @@
+
 ## TICKET MACHINE
 
 ## AUTOR. CALEBE DE PAULA BIANCHINI
@@ -29,7 +30,7 @@ Atores Cliente
 ```
 Sumário Uma quantia de dinheiro é inserida na máquina. É importante
 ressaltar que essa quantia sempre é representada por uma única
-nota de papel-moeda.
+nota de papel-moeda, podendo ter os valores 2, 5, 10, 20, 50, 100.
 Complexidade Médio
 Regras de Negócio N/D
 Pré-condições N/D
