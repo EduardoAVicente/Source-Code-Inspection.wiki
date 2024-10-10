@@ -125,7 +125,7 @@ mantêm uma soma total da quantidade de dinheiro que coletou durante toda sua op
 
 ## 2.4 Diagrama de Sequência – Solicitar bilhete
 
-![](imgs/SolicitarBilheteDiagramaSequencia.png)
+![Diagrama sem nome drawio (1)](https://github.com/user-attachments/assets/221dcc9d-26ed-4c4a-8783-35d78c00ac97)
 
 ## 2.5 Diagrama de Sequência – Solicitar troco
 
