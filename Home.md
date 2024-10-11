@@ -117,7 +117,7 @@ mantêm uma soma total da quantidade de dinheiro que coletou durante toda sua op
 
 ## 2.2 Diagrama de Classes de interação
 
-![](imgs/DiagramaClassesInteração.png)
+![](imgs/DiagramaClassesInteracao.png)
 
 ## 2.3 Diagrama de Sequência – Inserir dinheiro
 
